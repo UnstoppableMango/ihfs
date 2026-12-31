@@ -11,6 +11,7 @@
     in
     {
       packages.ctrfs = buildGoApplication {
+        enableParallelBuilding = true;
         pname = "ctrfs";
         version = "0.0.1";
         src = lib.cleanSource ./.;

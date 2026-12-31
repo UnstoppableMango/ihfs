@@ -60,6 +60,7 @@
           goEnv = mkGoEnv { pwd = ./.; };
 
           ihfs = buildGoApplication {
+            enableParallelBuilding = true;
             pname = "ihfs";
             version = "0.0.1";
 

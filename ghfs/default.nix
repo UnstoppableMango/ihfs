@@ -11,6 +11,7 @@
     in
     {
       packages.ghfs = buildGoApplication {
+        enableParallelBuilding = true;
         pname = "ghfs";
         version = "0.0.1";
         src = lib.cleanSource ./.;
