@@ -11,6 +11,7 @@
     in
     {
       packages.mockfs = buildGoApplication {
+        enableParallelBuilding = true;
         pname = "mockfs";
         version = "0.0.1";
         src = lib.cleanSource ./.;
